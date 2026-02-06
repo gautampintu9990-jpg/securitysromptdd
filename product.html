@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | PromptGuard AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body data-theme="dark">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <i data-lucide="shield-check"></i>
+                    <span>PromptGuard</span> AI
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/product.html" class="active">Product</a></li>
+                    <li><a href="/how-it-works.html">How It Works</a></li>
+                    <li><a href="/security.html">Security</a></li>
+                    <li><a href="/pricing.html">Pricing</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i data-lucide="sun" id="sun-icon"></i>
+                        <i data-lucide="moon" id="moon-icon" style="display: none;"></i>
+                    </button>
+                    <a href="/contact.html" class="btn btn-primary">Request Demo</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 10rem;">
+            <div class="container">
+                <div class="section-title">
+                    <h1>Enterprise-Grade AI Monitoring</h1>
+                    <p>Comprehensive visibility and control across your entire AI ecosystem.</p>
+                </div>
+
+                <div style="display: grid; gap: 8rem;">
+                    <!-- Feature 1 -->
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                        <div class="dashboard-preview">
+                            <img src="https://placehold.co/800x600/0f172a/38bdf8?text=Discovery+Dashboard"
+                                alt="AI Discovery">
+                        </div>
+                        <div>
+                            <div class="badge">Discovery</div>
+                            <h2>Discover AI usage across ChatGPT, Copilot, Gemini</h2>
+                            <p style="color: var(--text-secondary); margin: 1.5rem 0;">Shadow AI is the new shadow IT.
+                                PromptGuard identifies every AI interaction across your corporate network, including
+                                unofficial accounts and personal tools used for work.</p>
+                            <ul style="color: var(--text-secondary); line-height: 2;">
+                                <li><i data-lucide="search"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Automatic browser extension deployment</li>
+                                <li><i data-lucide="network"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Network-level proxy integration</li>
+                                <li><i data-lucide="app-window"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Support for 100+ LLM applications</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                        <div>
+                            <div class="badge">Monitoring</div>
+                            <h2>Monitor prompts & responses in real time</h2>
+                            <p style="color: var(--text-secondary); margin: 1.5rem 0;">Don't wait for a leak to happen.
+                                Our real-time engine inspects every prompt before it hits the LLM and every response
+                                before it reaches the user.</p>
+                            <ul style="color: var(--text-secondary); line-height: 2;">
+                                <li><i data-lucide="eye"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Stealth monitoring mode</li>
+                                <li><i data-lucide="alert-triangle"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Instant risk notification for SOC teams</li>
+                                <li><i data-lucide="filter"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-primary);"></i>
+                                    Context-aware filtering (PII, PCI, HIPAA)</li>
+                            </ul>
+                        </div>
+                        <div class="dashboard-preview">
+                            <img src="https://placehold.co/800x600/020617/38bdf8?text=Real-time+Feed+Mockup"
+                                alt="Real time monitoring">
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                        <div class="dashboard-preview">
+                            <img src="https://placehold.co/800x600/0f172a/fb7185?text=Risk+Classification+UI"
+                                alt="Risk Detection">
+                        </div>
+                        <div>
+                            <div class="badge">Detection</div>
+                            <h2>Detect Jailbreak, Toxicity, & Data Leakage</h2>
+                            <p style="color: var(--text-secondary); margin: 1.5rem 0;">Our advanced machine learning
+                                models classify risks beyond simple keywords. We detect intent-based attacks and subtle
+                                data exfiltration attempts.</p>
+                            <ul style="color: var(--text-secondary); line-height: 2;">
+                                <li><i data-lucide="shield-alert"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-error);"></i>
+                                    Jailbreak & Prompt Injection protection</li>
+                                <li><i data-lucide="smile-off"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-error);"></i>
+                                    Toxicity and Harassment filtering</li>
+                                <li><i data-lucide="code-2"
+                                        style="font-size: 1rem; margin-right: 0.5rem; color: var(--accent-error);"></i>
+                                    Proprietary code and credential detection</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audit Log Preview -->
+        <section class="section-padding" style="background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Full Audit Logs & History</h2>
+                    <p>Every interaction is logged for compliance and forensic analysis.</p>
+                </div>
+                <div class="dashboard-preview" style="max-width: 1000px; margin: 0 auto;">
+                    <div style="padding: 2rem; background: var(--bg-tertiary); min-height: 300px;">
+                        <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                            <thead>
+                                <tr
+                                    style="text-align: left; border-bottom: 1px solid var(--border-color); color: var(--text-secondary);">
+                                    <th style="padding: 1rem;">Timestamp</th>
+                                    <th style="padding: 1rem;">User</th>
+                                    <th style="padding: 1rem;">Tool</th>
+                                    <th style="padding: 1rem;">Risk Level</th>
+                                    <th style="padding: 1rem;">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-bottom: 1px solid var(--border-color);">
+                                    <td style="padding: 1rem;">2026-02-06 08:33:12</td>
+                                    <td style="padding: 1rem;">david.s@enterprise.com</td>
+                                    <td style="padding: 1rem;">ChatGPT Plus</td>
+                                    <td style="padding: 1rem;"><span
+                                            style="color: var(--accent-error); background: rgba(251, 113, 133, 0.1); padding: 0.2rem 0.6rem; border-radius: 4px;">High
+                                            (PII)</span></td>
+                                    <td style="padding: 1rem;">Blocked</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--border-color);">
+                                    <td style="padding: 1rem;">2026-02-06 08:31:05</td>
+                                    <td style="padding: 1rem;">sarah.l@engineering.co</td>
+                                    <td style="padding: 1rem;">GitHub Copilot</td>
+                                    <td style="padding: 1rem;"><span
+                                            style="color: var(--accent-success); background: rgba(74, 222, 128, 0.1); padding: 0.2rem 0.6rem; border-radius: 4px;">Low</span>
+                                    </td>
+                                    <td style="padding: 1rem;">Allowed</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--border-color);">
+                                    <td style="padding: 1rem;">2026-02-06 08:28:44</td>
+                                    <td style="padding: 1rem;">mark.j@marketing.net</td>
+                                    <td style="padding: 1rem;">Claude 3</td>
+                                    <td style="padding: 1rem;"><span
+                                            style="color: #fbbf24; background: rgba(251, 191, 36, 0.1); padding: 0.2rem 0.6rem; border-radius: 4px;">Medium</span>
+                                    </td>
+                                    <td style="padding: 1rem;">Flagged</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <i data-lucide="shield-check"></i>
+                        <span>PromptGuard</span> AI
+                    </a>
+                    <p>Securing the future of enterprise AI through intelligent monitoring and governance.</p>
+                </div>
+                <!-- ... identical footer ... -->
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

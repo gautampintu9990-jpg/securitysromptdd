@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Demo | PromptGuard AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-form {
+            background: var(--bg-secondary);
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            color: var(--text-primary);
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+        }
+
+        .trust-badges {
+            margin-top: 4rem;
+            display: flex;
+            gap: 2rem;
+            opacity: 0.6;
+            flex-wrap: wrap;
+        }
+
+        .trust-badges img {
+            height: 40px;
+            filter: grayscale(100%) invert(var(--invert-trust, 0));
+        }
+
+        [data-theme='dark'] {
+            --invert-trust: 1;
+        }
+    </style>
+</head>
+
+<body data-theme="dark">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <i data-lucide="shield-check"></i>
+                    <span>PromptGuard</span> AI
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/product.html">Product</a></li>
+                    <li><a href="/how-it-works.html">How It Works</a></li>
+                    <li><a href="/security.html">Security</a></li>
+                    <li><a href="/pricing.html">Pricing</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i data-lucide="sun" id="sun-icon"></i>
+                        <i data-lucide="moon" id="moon-icon" style="display: none;"></i>
+                    </button>
+                    <a href="/contact.html" class="btn btn-primary">Request Demo</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 10rem;">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h2>Ready to secure your enterprise AI?</h2>
+                        <p style="color: var(--text-secondary); margin-bottom: 2rem;">Our security experts will walk you
+                            through a personalized demo of PromptGuard and show you how to gain visibility into your
+                            organization's AI usage.</p>
+
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div class="feature-icon" style="margin-bottom: 0; width: 40px; height: 40px;"><i
+                                        data-lucide="check"></i></div>
+                                <span>See real-time prompt monitoring in action</span>
+                            </div>
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div class="feature-icon" style="margin-bottom: 0; width: 40px; height: 40px;"><i
+                                        data-lucide="check"></i></div>
+                                <span>Learn how to detect and block data leaks</span>
+                            </div>
+                            <div style="display: flex; gap: 1rem; align-items: center;">
+                                <div class="feature-icon" style="margin-bottom: 0; width: 40px; height: 40px;"><i
+                                        data-lucide="check"></i></div>
+                                <span>Get a custom risk assessment for your stack</span>
+                            </div>
+                        </div>
+
+                        <div class="trust-badges">
+                            <img src="https://placehold.co/120x40/transparent/94a3b8?text=Fortune+500"
+                                alt="Fortune 500">
+                            <img src="https://placehold.co/120x40/transparent/94a3b8?text=SOC2+Type+II" alt="SOC2">
+                            <img src="https://placehold.co/120x40/transparent/94a3b8?text=GDPR" alt="GDPR">
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="demo-form">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" placeholder="John" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" placeholder="Doe" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Work Email</label>
+                                <input type="email" id="email" placeholder="john@enterprise.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" placeholder="Acme Inc." required>
+                            </div>
+                            <div class="form-group">
+                                <label for="size">Company Size</label>
+                                <select id="size">
+                                    <option value="1-50">1-50 employees</option>
+                                    <option value="51-200">51-200 employees</option>
+                                    <option value="201-1000">201-1000 employees</option>
+                                    <option value="1000+">1000+ employees</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">How can we help?</label>
+                                <textarea id="message" rows="4"
+                                    placeholder="Tell us about your security needs..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Schedule Demo</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- ... identical footer ... -->
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('demo-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you! Our team will contact you shortly to schedule your demo.');
+        });
+    </script>
+</body>
+
+</html>

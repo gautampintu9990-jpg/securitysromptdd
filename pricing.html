@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | PromptGuard AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .pricing-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+
+        .pricing-card.popular {
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 30px rgba(56, 189, 248, 0.15);
+            position: relative;
+        }
+
+        .pricing-card.popular::after {
+            content: 'Most Popular';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--accent-primary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 1.5rem 0;
+            font-family: var(--font-heading);
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .pricing-features {
+            margin: 2rem 0;
+            flex-grow: 1;
+        }
+
+        .pricing-features li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .pricing-features i {
+            color: var(--accent-success);
+        }
+    </style>
+</head>
+
+<body data-theme="dark">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <i data-lucide="shield-check"></i>
+                    <span>PromptGuard</span> AI
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/product.html">Product</a></li>
+                    <li><a href="/how-it-works.html">How It Works</a></li>
+                    <li><a href="/security.html">Security</a></li>
+                    <li><a href="/pricing.html" class="active">Pricing</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i data-lucide="sun" id="sun-icon"></i>
+                        <i data-lucide="moon" id="moon-icon" style="display: none;"></i>
+                    </button>
+                    <a href="/contact.html" class="btn btn-primary">Request Demo</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 10rem;">
+            <div class="container">
+                <div class="section-title">
+                    <h1>Simple, Transparent Pricing</h1>
+                    <p>Scalable solutions for teams of all sizes.</p>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: center; align-items: center; gap: 1rem; margin-bottom: 3rem;">
+                    <span id="monthly-label" style="font-weight: 600;">Monthly</span>
+                    <div id="billing-toggle"
+                        style="width: 50px; height: 26px; background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 13px; position: relative; cursor: pointer;">
+                        <div id="toggle-knob"
+                            style="width: 20px; height: 20px; background: var(--accent-primary); border-radius: 50%; position: absolute; top: 2px; left: 2px; transition: var(--transition);">
+                        </div>
+                    </div>
+                    <span id="yearly-label" style="color: var(--text-secondary);">Yearly <span
+                            style="color: var(--accent-success); font-size: 0.8rem; background: rgba(74, 222, 128, 0.1); padding: 2px 6px; border-radius: 4px; margin-left: 4px;">Save
+                            20%</span></span>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Free -->
+                    <div class="pricing-card">
+                        <h3>Starter</h3>
+                        <p style="color: var(--text-secondary);">For individuals and small teams</p>
+                        <div class="price">$0<span>/mo</span></div>
+                        <ul class="pricing-features">
+                            <li><i data-lucide="check"></i> Up to 5 users</li>
+                            <li><i data-lucide="check"></i> Basic Prompt Discovery</li>
+                            <li><i data-lucide="check"></i> 7-day audit logs</li>
+                            <li><i data-lucide="check"></i> Community support</li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-outline">Get Started</a>
+                    </div>
+
+                    <!-- Pro -->
+                    <div class="pricing-card popular">
+                        <h3>Professional</h3>
+                        <p style="color: var(--text-secondary);">For growing companies</p>
+                        <div class="price" id="pro-price">$49<span>/user/mo</span></div>
+                        <ul class="pricing-features">
+                            <li><i data-lucide="check"></i> Up to 100 users</li>
+                            <li><i data-lucide="check"></i> Real-time Monitoring</li>
+                            <li><i data-lucide="check"></i> Jailbreak Detection</li>
+                            <li><i data-lucide="check"></i> 90-day audit logs</li>
+                            <li><i data-lucide="check"></i> Priority Email Support</li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-primary">Start Free Trial</a>
+                    </div>
+
+
+                    <!-- Enterprise -->
+                    <div class="pricing-card">
+                        <h3>Enterprise</h3>
+                        <p style="color: var(--text-secondary);">For large organizations</p>
+                        <div class="price">Custom</div>
+                        <ul class="pricing-features">
+                            <li><i data-lucide="check"></i> Unlimited users</li>
+                            <li><i data-lucide="check"></i> Advanced Policy Engine</li>
+                            <li><i data-lucide="check"></i> Custom API Integrations</li>
+                            <li><i data-lucide="check"></i> Unlimited audit logs</li>
+                            <li><i data-lucide="check"></i> 24/7 Dedicated Support</li>
+                            <li><i data-lucide="check"></i> On-premise deployment</li>
+                        </ul>
+                        <a href="/contact.html" class="btn btn-outline">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- ... identical footer ... -->
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
